@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: todo-list-api
+  # Default: H2 stored in ./data, no installation needed.
+  datasource:
+    url: jdbc:h2:file:./data/todolist
+    username: sa
+    password: ""
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate # the schema belongs to Flyway (db/migration)

@@ -1,0 +1,15 @@
+# PostgreSQL for the "postgres" Spring profile (local development only).
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: todolist
+      POSTGRES_USER: todolist
+      POSTGRES_PASSWORD: todolist
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+volumes:
+  db-data:

@@ -1,0 +1,6 @@
+# Defaults match docker-compose.yml; override them with environment variables elsewhere.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/todolist}
+    username: ${DB_USERNAME:todolist}
+    password: ${DB_PASSWORD:todolist}

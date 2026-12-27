@@ -1,0 +1,9 @@
+target/
+data/
+node_modules/
+dist/
+*.tsbuildinfo
+.idea/
+.vscode/
+*.iml
+.DS_Store
